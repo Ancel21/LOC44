@@ -1,0 +1,38 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Source code
+*.cs     text diff=csharp
+*.ts     text
+*.tsx    text
+*.js     text
+*.jsx    text
+*.json   text
+*.xml    text
+*.config text
+
+# Documentation
+*.md     text
+*.txt    text
+
+# Scripts
+*.sh     text eol=lf
+*.bat    text eol=crlf
+*.ps1    text eol=crlf
+
+# Ignore files for linguist (GitHub stats)
+*.sql linguist-detectable=false
+*.json linguist-language=JSON
+client/* linguist-vendored=false
+src/* linguist-vendored=false
+
+# Binary files
+*.dll binary
+*.exe binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary

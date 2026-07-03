@@ -1,0 +1,184 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>3a189c74-1a56-4711-b79a-c982154d7efb</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <ProjectTypeGuids>{789894c7-04a9-4a11-a6b5-3f4435165112};{1b580a1a-fdb3-4b32-83e1-6407eb2722e6};{349c5851-65df-11da-9384-00065b846f21};{888888a0-9f3d-457c-b088-3a5042f75d52}</ProjectTypeGuids>
+    <StartupFile>app.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <LaunchProvider>Web launcher</LaunchProvider>
+    <WebBrowserUrl>http://localhost</WebBrowserUrl>
+    <OutputPath>.</OutputPath>
+    <SuppressCollectPythonCloudServiceFiles>true</SuppressCollectPythonCloudServiceFiles>
+    <Name>Loc'auto44</Name>
+    <RootNamespace>Loc'auto44</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="app.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include=".gitignore" />
+    <Content Include="ARCHITECTURE.md" />
+    <Content Include="CarRentalPlatform.sln" />
+    <Content Include="client\.env.example" />
+    <Content Include="client\.eslintrc.cjs" />
+    <Content Include="client\index.html" />
+    <Content Include="client\package.json" />
+    <Content Include="client\postcss.config.js" />
+    <Content Include="client\src\App.tsx" />
+    <Content Include="client\src\components\Layout.tsx" />
+    <Content Include="client\src\components\ProtectedRoute.tsx" />
+    <Content Include="client\src\index.css" />
+    <Content Include="client\src\main.tsx" />
+    <Content Include="client\src\pages\AdminDashboard.tsx" />
+    <Content Include="client\src\pages\CarDetail.tsx" />
+    <Content Include="client\src\pages\Cars.tsx" />
+    <Content Include="client\src\pages\Home.tsx" />
+    <Content Include="client\src\pages\Login.tsx" />
+    <Content Include="client\src\pages\MyBookings.tsx" />
+    <Content Include="client\src\pages\Register.tsx" />
+    <Content Include="client\src\services\api.ts" />
+    <Content Include="client\src\services\auth.service.ts" />
+    <Content Include="client\src\services\booking.service.ts" />
+    <Content Include="client\src\services\car.service.ts" />
+    <Content Include="client\src\store\authStore.ts" />
+    <Content Include="client\src\types\index.ts" />
+    <Content Include="client\src\vite-env.d.ts" />
+    <Content Include="client\tailwind.config.js" />
+    <Content Include="client\tsconfig.json" />
+    <Content Include="client\tsconfig.node.json" />
+    <Content Include="client\vite.config.ts" />
+    <Content Include="COMPILATION_SUCCESS.md" />
+    <Content Include="docker-compose.yml" />
+    <Content Include="Dockerfile.backend" />
+    <Content Include="Dockerfile.frontend" />
+    <Content Include="DOCKER_GUIDE.md" />
+    <Content Include="DONNEES_TEST.md" />
+    <Content Include="INDEX.md" />
+    <Content Include="INSTALLATION.md" />
+    <Content Include="LANCEMENT_RAPIDE.md" />
+    <Content Include="nginx.conf" />
+    <Content Include="package.json" />
+    <Content Include="PAIEMENT_GUIDE.md" />
+    <Content Include="PROJET_TERMINE.md" />
+    <Content Include="README.md" />
+    <Content Include="RECAP_VISUEL.txt" />
+    <Content Include="requirements.txt" />
+    <Content Include="src\CarRental.API\appsettings.json" />
+    <Content Include="src\CarRental.API\CarRental.API.csproj" />
+    <Content Include="src\CarRental.API\Controllers\AuthController.cs" />
+    <Content Include="src\CarRental.API\Controllers\BookingsController.cs" />
+    <Content Include="src\CarRental.API\Controllers\CarsController.cs" />
+    <Content Include="src\CarRental.API\Controllers\ReportsController.cs" />
+    <Content Include="src\CarRental.API\Program.cs" />
+    <Content Include="src\CarRental.Application\CarRental.Application.csproj" />
+    <Content Include="src\CarRental.Application\DTOs\Auth\AuthResponseDto.cs" />
+    <Content Include="src\CarRental.Application\DTOs\Auth\LoginDto.cs" />
+    <Content Include="src\CarRental.Application\DTOs\Auth\RegisterDto.cs" />
+    <Content Include="src\CarRental.Application\DTOs\Bookings\BookingDto.cs" />
+    <Content Include="src\CarRental.Application\DTOs\Bookings\CreateBookingDto.cs" />
+    <Content Include="src\CarRental.Application\DTOs\Bookings\SearchCarsDto.cs" />
+    <Content Include="src\CarRental.Application\DTOs\Cars\CarDto.cs" />
+    <Content Include="src\CarRental.Application\DTOs\Cars\CreateCarDto.cs" />
+    <Content Include="src\CarRental.Application\Services\AuthService.cs" />
+    <Content Include="src\CarRental.Application\Services\BookingService.cs" />
+    <Content Include="src\CarRental.Application\Services\CarService.cs" />
+    <Content Include="src\CarRental.Application\Services\IAuthService.cs" />
+    <Content Include="src\CarRental.Application\Services\IBookingService.cs" />
+    <Content Include="src\CarRental.Application\Services\ICarService.cs" />
+    <Content Include="src\CarRental.Application\Services\IEmailService.cs" />
+    <Content Include="src\CarRental.Application\Services\IExcelExportService.cs" />
+    <Content Include="src\CarRental.Core\CarRental.Core.csproj" />
+    <Content Include="src\CarRental.Core\Entities\BaseEntity.cs" />
+    <Content Include="src\CarRental.Core\Entities\Booking.cs" />
+    <Content Include="src\CarRental.Core\Entities\Car.cs" />
+    <Content Include="src\CarRental.Core\Entities\Transaction.cs" />
+    <Content Include="src\CarRental.Core\Entities\User.cs" />
+    <Content Include="src\CarRental.Core\Interfaces\IRepository.cs" />
+    <Content Include="src\CarRental.Core\Interfaces\IUnitOfWork.cs" />
+    <Content Include="src\CarRental.Infrastructure\CarRental.Infrastructure.csproj" />
+    <Content Include="src\CarRental.Infrastructure\Data\ApplicationDbContext.cs" />
+    <Content Include="src\CarRental.Infrastructure\Data\Repository.cs" />
+    <Content Include="src\CarRental.Infrastructure\Data\UnitOfWork.cs" />
+    <Content Include="src\CarRental.Infrastructure\Services\EmailService.cs" />
+    <Content Include="src\CarRental.Infrastructure\Services\ExcelExportService.cs" />
+    <Content Include="start.bat" />
+    <Content Include="start.sh" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="client\" />
+    <Folder Include="client\src\" />
+    <Folder Include="client\src\components\" />
+    <Folder Include="client\src\pages\" />
+    <Folder Include="client\src\services\" />
+    <Folder Include="client\src\store\" />
+    <Folder Include="client\src\types\" />
+    <Folder Include="src\" />
+    <Folder Include="src\CarRental.API\" />
+    <Folder Include="src\CarRental.API\Controllers\" />
+    <Folder Include="src\CarRental.Application\" />
+    <Folder Include="src\CarRental.Application\DTOs\" />
+    <Folder Include="src\CarRental.Application\DTOs\Auth\" />
+    <Folder Include="src\CarRental.Application\DTOs\Bookings\" />
+    <Folder Include="src\CarRental.Application\DTOs\Cars\" />
+    <Folder Include="src\CarRental.Application\Services\" />
+    <Folder Include="src\CarRental.Core\" />
+    <Folder Include="src\CarRental.Core\Entities\" />
+    <Folder Include="src\CarRental.Core\Interfaces\" />
+    <Folder Include="src\CarRental.Infrastructure\" />
+    <Folder Include="src\CarRental.Infrastructure\Data\" />
+    <Folder Include="src\CarRental.Infrastructure\Services\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.Web.targets" />
+  <!-- Specify pre- and post-build commands in the BeforeBuild and 
+       AfterBuild targets below. -->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <AutoAssignPort>True</AutoAssignPort>
+          <UseCustomServer>True</UseCustomServer>
+          <CustomServerUrl>http://localhost</CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}" User="">
+        <WebProjectProperties>
+          <StartPageUrl>
+          </StartPageUrl>
+          <StartAction>CurrentPage</StartAction>
+          <AspNetDebugging>True</AspNetDebugging>
+          <SilverlightDebugging>False</SilverlightDebugging>
+          <NativeDebugging>False</NativeDebugging>
+          <SQLDebugging>False</SQLDebugging>
+          <ExternalProgram>
+          </ExternalProgram>
+          <StartExternalURL>
+          </StartExternalURL>
+          <StartCmdLineArguments>
+          </StartCmdLineArguments>
+          <StartWorkingDirectory>
+          </StartWorkingDirectory>
+          <EnableENC>False</EnableENC>
+          <AlwaysStartWebServerOnDebug>False</AlwaysStartWebServerOnDebug>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

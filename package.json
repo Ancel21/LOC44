@@ -1,0 +1,11 @@
+{
+  "name": "car-rental-platform",
+  "version": "1.0.0",
+  "description": "Plateforme moderne de location de voitures",
+  "scripts": {
+    "install-all": "dotnet restore && cd client && npm install",
+    "build-backend": "cd src/CarRental.API && dotnet build",
+    "build-frontend": "cd client && npm run build",
+    "build-all": "npm run build-backend && npm run build-frontend"
+  }
+}
